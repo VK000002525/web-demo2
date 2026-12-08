@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: m1-web-app-deploy
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: m1-web-app
+  template:
+    metadata:
+      labels:
+        app: m1-web-app
+    spec:
+      containers:
+        - name: m1-web-app
+          image: vk0025/m1-web-app:1.0
+          ports:
+            - containerPort: 80
