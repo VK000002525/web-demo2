@@ -14,6 +14,7 @@ spec:
     spec:
       containers:
         - name: m1-web-app
-          image: vk0025/m1-web-app:1.0
+          image: vk0025/m1-web-app:1.1
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
