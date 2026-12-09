@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'vk0025/m1-web-app:1.0'
+        DOCKER_IMAGE = 'vk0025/m1-web-app:1.1'
     }
 
     stages {
